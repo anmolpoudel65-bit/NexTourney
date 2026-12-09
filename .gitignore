@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment variables (keep templates tracked)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Local FYP academic artifacts & logbooks (kept locally outside code repo)
+Artifacts/
+FYP meeting log*
